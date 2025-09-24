@@ -1,2 +1,3 @@
-public class Heavy {
+public class Heavy extends Enemy{
+    //not implemented
 }

@@ -1,2 +1,3 @@
-public class Juggernaut {
+public class Juggernaut extends Heavy{
+    //not implemented
 }

@@ -1,2 +1,3 @@
-public class Captain {
+public class Captain extends Enemy{
+    //not implemented
 }
