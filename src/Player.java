@@ -1,12 +1,21 @@
-public class Player {
-    private int player_health;
-    private int player_cash;
-    private String player_name;
+public class Player extends Character { //creating a class for the player,
+    public int health;
+    public int cash;
+    public String name;
+    public int attack;
+    public int defense;
 
-    public Player (int player_health, int player_cash, String player_name){
-        this.player_health = player_health;
-        this.player_cash = player_cash;
-        this.player_name = player_name;
+    public Player (int player_health, int player_cash, String player_name, int attack, int defense){
+        this.health = health;
+        this.cash = cash;
+        this.name = name;
+        this.attack = attack;
+        this.defense = defense;
+
 
     }
+
+
+
+
 }
